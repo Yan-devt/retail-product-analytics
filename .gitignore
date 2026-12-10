@@ -1,0 +1,19 @@
+﻿# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS & VS Code
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Credentials / secrets
+*.json
+.env
+
+# Uncomment if you don't want raw CSVs pushed to GitHub
+# data/raw/*.csv
