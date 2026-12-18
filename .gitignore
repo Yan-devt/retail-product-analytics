@@ -17,3 +17,15 @@ Thumbs.db
 
 # Uncomment if you don't want raw CSVs pushed to GitHub
 # data/raw/*.csv
+# Секреты и ключи сервисных аккаунтов
+secrets/
+*.json
+!package.json
+!package-lock.json
+*credentials*.json
+
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
